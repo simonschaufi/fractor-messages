@@ -1,0 +1,1 @@
+Remove package from "require" and "require-dev" in `composer.json`
